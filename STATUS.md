@@ -5,7 +5,7 @@ Skeleton assembled from the working tree on 2026-12-01. It is not yet publishabl
 ## Blocking
 
 - [ ] **Fill the authors** in `CITATION.cff`, `README.md` and the CRediT statement in the paper.
-- [ ] **Create the repository** on GitHub or Gitee, then paste the URL into the paper's code-availability section,
+- [ ] **Create the repository** (an empty one, no README) on GitHub or Gitee, then paste the URL into the paper's code-availability section,
       which currently promises a location without naming one.
 - [ ] **Replace absolute paths.** Twelve tools embed `/root/pointcept_data` and `/mnt/e/Pointcept-main`:
 
