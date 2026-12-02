@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+exp/
+*.pth
+*.npy
+*.las
+*.laz
+.DS_Store

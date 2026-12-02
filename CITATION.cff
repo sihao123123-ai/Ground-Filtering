@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the two datasets."
+title: "What Actually Limits PointNet++ Ground Filtering? Receptive-Field Geometry, Normalization Instability, and Why Local Terrain Priors Only Pay in Pairs"
+type: software
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    affiliation: "[Institution]"
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    affiliation: "[Institution]"
+repository-code: "https://github.com/[user]/[repo]"
+license: MIT
+keywords:
+  - ground filtering
+  - airborne laser scanning
+  - PointNet++
+  - OpenGF
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "What Actually Limits PointNet++ Ground Filtering? Receptive-Field Geometry, Normalization Instability, and Why Local Terrain Priors Only Pay in Pairs"
+  authors:
+    - family-names: "[Family name]"
+      given-names: "[Given name]"
+  journal: "Computers & Geosciences"
+  year: 2026
