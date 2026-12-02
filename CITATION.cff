@@ -9,7 +9,7 @@ authors:
   - family-names: "[Family name]"
     given-names: "[Given name]"
     affiliation: "[Institution]"
-repository-code: "https://github.com/[user]/[repo]"
+repository-code: "https://github.com/sihao123123-ai/Ground-Filtering"
 license: MIT
 keywords:
   - ground filtering
